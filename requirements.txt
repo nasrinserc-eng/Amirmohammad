@@ -1,0 +1,5 @@
+python-telegram-bot
+spotipy
+yt-dlp
+python-dotenv
+ffmpeg-python
